@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>15 Greenfield — Bed &amp; Breakfast, Hampton, NY</title>
+<meta name="description" content="15 Greenfield is a bed &amp; breakfast in Hampton, New York, in the rolling farmland of Washington County, near the Vermont border. Rooms, rates, and booking inquiries.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%233d4a35'/><text x='50' y='66' font-size='44' font-family='Georgia,serif' fill='%23f2ead8' text-anchor='middle'>15</text></svg>">
+<style>
+  :root{
+    --moss:#3d4a35;
+    --moss-deep:#2b3625;
+    --cream:#f7f2e7;
+    --paper:#fffdf7;
+    --ink:#2a2c24;
+    --muted:#6f7263;
+    --clay:#a85f38;
+    --line:#e3dbc8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+  h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+  a{color:var(--moss)}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 24px}
+  .fill{background:#fdf0d5;border:1px dashed var(--clay);color:#7a421f;border-radius:4px;padding:0 6px;font-size:.92em;white-space:nowrap}
+
+  header{position:sticky;top:0;background:rgba(247,242,231,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+  nav .brand{font-family:Georgia,serif;font-size:1.25rem}
+  nav .brand small{display:block;font-family:-apple-system,sans-serif;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+  nav .links a{margin-left:22px;color:var(--muted);text-decoration:none;font-size:.95rem}
+  nav .links a:hover{color:var(--moss)}
+  nav .book-btn{background:var(--moss);color:#fff!important;padding:9px 18px;border-radius:8px;font-weight:600}
+  nav .book-btn:hover{background:var(--moss-deep)}
+
+  .hero{padding:72px 0 40px;text-align:center}
+  .hero .kicker{letter-spacing:.24em;text-transform:uppercase;font-size:.78rem;color:var(--clay);font-weight:700;margin-bottom:18px}
+  .hero h1{font-size:clamp(2.6rem,7vw,4.4rem);line-height:1.08;margin-bottom:20px}
+  .hero p.lede{font-size:1.22rem;color:var(--muted);max-width:640px;margin:0 auto 34px}
+  .btn{display:inline-block;padding:13px 28px;border-radius:8px;font-weight:600;text-decoration:none;margin:0 6px 10px}
+  .btn-primary{background:var(--moss);color:#fff}
+  .btn-primary:hover{background:var(--moss-deep)}
+  .btn-ghost{border:1.5px solid var(--moss);color:var(--moss)}
+  .btn-ghost:hover{background:#eef0e6}
+
+  /* Image placeholders: replace each .ph div with <img src="images/xxx.jpg" alt="..."> */
+  .ph{border-radius:14px;display:flex;align-items:center;justify-content:center;text-align:center;color:#f2ead8;
+      background:linear-gradient(150deg,#5a6b4c 0%,#3d4a35 55%,#2b3625 100%);min-height:200px;padding:24px}
+  .ph span{font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;opacity:.9}
+  .ph.tall{min-height:420px}
+  .hero-img{margin:26px auto 0;max-width:1020px}
+  img.real{width:100%;height:100%;object-fit:cover;border-radius:14px;display:block}
+
+  section{padding:60px 0;border-top:1px solid var(--line)}
+  section h2{font-size:2rem;margin-bottom:8px}
+  section .sub{color:var(--muted);max-width:660px;margin-bottom:34px;font-size:1.05rem}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .split p{margin-bottom:16px;color:#3c3f33}
+  @media(max-width:760px){.split{grid-template-columns:1fr}}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+  .room{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .room .ph{border-radius:0;min-height:190px}
+  .room .body{padding:24px}
+  .room h3{font-size:1.4rem;margin-bottom:6px}
+  .room .price{color:var(--clay);font-weight:700;margin-bottom:12px}
+  .room p{color:var(--muted);font-size:.97rem;margin-bottom:14px}
+  .room ul{list-style:none;color:var(--muted);font-size:.94rem}
+  .room ul li{padding-left:20px;position:relative;margin-bottom:5px}
+  .room ul li::before{content:"·";position:absolute;left:6px;color:var(--clay);font-weight:900}
+
+  .amen{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+  .amen div{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .amen h3{font-size:1.1rem;margin-bottom:6px}
+  .amen p{color:var(--muted);font-size:.95rem}
+
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .gallery .ph{min-height:180px}
+
+  table.rates{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  table.rates th,table.rates td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line)}
+  table.rates th{background:#eef0e6;font-family:Georgia,serif;font-weight:400;font-size:1.02rem}
+  table.rates tr:last-child td{border-bottom:none}
+
+  .policies{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;color:var(--muted);font-size:.97rem}
+  .policies h3{color:var(--ink);font-size:1.08rem;margin-bottom:6px}
+
+  /* Booking */
+  .booking{background:var(--moss-deep);color:#f2ead8;border-radius:18px;padding:44px}
+  .booking h2{color:#fff}
+  .booking .sub{color:#cfd4c2}
+  form.book{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  form.book label{display:block;font-size:.85rem;font-weight:600;letter-spacing:.04em;margin-bottom:6px;color:#e6e2d2}
+  form.book input,form.book select,form.book textarea{
+    width:100%;padding:12px 14px;border-radius:8px;border:1px solid #55624c;background:#fffdf7;color:var(--ink);font-size:1rem;font-family:inherit}
+  form.book .full{grid-column:1/-1}
+  form.book button{grid-column:1/-1;background:var(--clay);color:#fff;border:none;padding:15px;border-radius:8px;font-size:1.05rem;font-weight:700;cursor:pointer}
+  form.book button:hover{background:#8f4f2c}
+  .booking .note{font-size:.9rem;color:#b9bfa9;margin-top:16px}
+  @media(max-width:640px){form.book{grid-template-columns:1fr}.booking{padding:28px 22px}nav .links a:not(.book-btn){display:none}}
+
+  footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted);font-size:.96rem}
+  footer .big{font-family:Georgia,serif;font-size:1.5rem;color:var(--ink);margin-bottom:8px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="brand">15 Greenfield<small>Bed &amp; Breakfast · Hampton, NY</small></div>
+      <div class="links">
+        <a href="#house">The House</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#area">The Area</a>
+        <a href="#rates">Rates</a>
+        <a class="book-btn" href="#book">Book a Stay</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <div class="kicker">Hampton, New York · Washington County</div>
+    <h1>A quiet house<br>in green country.</h1>
+    <p class="lede">15 Greenfield is a bed &amp; breakfast in the rolling farmland of upstate New York, minutes from the Vermont border — <span class="fill">[FILL IN: one-line hook — e.g. "a restored farmhouse with mountain views and a proper country breakfast"]</span>.</p>
+    <a class="btn btn-primary" href="#book">Check Availability</a>
+    <a class="btn btn-ghost" href="#rooms">See the Rooms</a>
+    <div class="hero-img">
+      <!-- REPLACE with: <img class="real" src="images/house-front.jpg" alt="15 Greenfield, front of house"> -->
+      <div class="ph tall"><span>[ Photo: front of house / grounds ]</span></div>
+    </div>
+  </div>
+
+  <section id="house">
+    <div class="split">
+      <div>
+        <h2>The House</h2>
+        <p class="sub" style="margin-bottom:20px">Hosted by Rick Hyland.</p>
+        <p><span class="fill">[FILL IN: the house's story — when built, style, what makes it special, how Rick came to it. 2–3 short paragraphs.]</span></p>
+        <p>Guests have the run of <span class="fill">[FILL IN: common spaces — porch, sitting room, garden, acreage]</span>, and breakfast is <span class="fill">[FILL IN: what's served, when, where — e.g. "served 7:30–9:30 in the dining room: eggs from down the road, homemade bread, strong coffee"]</span>.</p>
+        <p><span class="fill">[FILL IN: who it's perfect for — leaf-peepers, skiers, wedding guests, writers, people passing through to Vermont]</span></p>
+      </div>
+      <!-- REPLACE with: <img class="real" src="images/porch.jpg" alt="The porch at 15 Greenfield"> -->
+      <div class="ph tall"><span>[ Photo: porch / interior / garden ]</span></div>
+    </div>
+  </section>
+
+  <section id="rooms">
+    <h2>Rooms</h2>
+    <p class="sub"><span class="fill">[FILL IN: number of rooms]</span> guest rooms, each with <span class="fill">[FILL IN: private/shared bath, linens, etc.]</span>. Rates include breakfast.</p>
+    <div class="grid">
+
+      <div class="room">
+        <!-- REPLACE with: <img class="real" src="images/room-1.jpg" alt="[Room name]"> -->
+        <div class="ph"><span>[ Photo: Room 1 ]</span></div>
+        <div class="body">
+          <h3><span class="fill">[FILL IN: Room name]</span></h3>
+          <div class="price">$<span class="fill">[FILL IN]</span> / night</div>
+          <p><span class="fill">[FILL IN: 2-sentence description — bed size, view, floor, character]</span></p>
+          <ul>
+            <li>Sleeps <span class="fill">[FILL IN]</span></li>
+            <li><span class="fill">[FILL IN: bath — private / shared]</span></li>
+            <li><span class="fill">[FILL IN: standout feature]</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="room">
+        <div class="ph"><span>[ Photo: Room 2 ]</span></div>
+        <div class="body">
+          <h3><span class="fill">[FILL IN: Room name]</span></h3>
+          <div class="price">$<span class="fill">[FILL IN]</span> / night</div>
+          <p><span class="fill">[FILL IN: 2-sentence description]</span></p>
+          <ul>
+            <li>Sleeps <span class="fill">[FILL IN]</span></li>
+            <li><span class="fill">[FILL IN: bath]</span></li>
+            <li><span class="fill">[FILL IN: standout feature]</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="room">
+        <div class="ph"><span>[ Photo: Room 3 / whole house ]</span></div>
+        <div class="body">
+          <h3><span class="fill">[FILL IN: Room name or "Whole House"]</span></h3>
+          <div class="price">$<span class="fill">[FILL IN]</span> / night</div>
+          <p><span class="fill">[FILL IN: description — or delete this card if only two rooms]</span></p>
+          <ul>
+            <li>Sleeps <span class="fill">[FILL IN]</span></li>
+            <li><span class="fill">[FILL IN: bath]</span></li>
+            <li><span class="fill">[FILL IN: standout feature]</span></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="amenities">
+    <h2>Amenities</h2>
+    <p class="sub">Everything included with your stay. <span class="fill">[FILL IN: trim/extend this list to what's true]</span></p>
+    <div class="amen">
+      <div><h3>Country Breakfast</h3><p><span class="fill">[FILL IN: what's served]</span>, dietary needs accommodated with notice.</p></div>
+      <div><h3>Fast Wi-Fi</h3><p>Good enough for remote work — <span class="fill">[FILL IN: speed / workspace details]</span>.</p></div>
+      <div><h3>Parking</h3><p>Free on-site parking for <span class="fill">[FILL IN: #]</span> cars.</p></div>
+      <div><h3>Porch &amp; Grounds</h3><p><span class="fill">[FILL IN: acreage, garden, fire pit, trails]</span>.</p></div>
+      <div><h3>Check-in</h3><p>From <span class="fill">[FILL IN: time]</span>; late arrivals fine with a heads-up.</p></div>
+      <div><h3>Pets</h3><p><span class="fill">[FILL IN: welcome / not at this time]</span>.</p></div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <p class="sub">A look around. <span class="fill">[FILL IN: 6–9 photos — rooms, breakfast, grounds, seasons]</span></p>
+    <div class="gallery">
+      <div class="ph"><span>[ Photo ]</span></div>
+      <div class="ph"><span>[ Photo ]</span></div>
+      <div class="ph"><span>[ Photo ]</span></div>
+      <div class="ph"><span>[ Photo ]</span></div>
+      <div class="ph"><span>[ Photo ]</span></div>
+      <div class="ph"><span>[ Photo ]</span></div>
+    </div>
+  </section>
+
+  <section id="area">
+    <h2>The Area</h2>
+    <p class="sub">Hampton sits in Washington County farm country, hard against the Vermont line — Lake Champlain's southern end to the north, the Green Mountains to the east.</p>
+    <div class="grid">
+      <div class="room"><div class="body">
+        <h3>Nearby</h3>
+        <ul>
+          <li>Poultney, VT — <span class="fill">[FILL IN: drive time]</span></li>
+          <li>Lake St. Catherine — <span class="fill">[FILL IN]</span></li>
+          <li>Granville, NY — <span class="fill">[FILL IN]</span></li>
+          <li><span class="fill">[FILL IN: favorite local spots — diners, farm stands, swimming holes]</span></li>
+        </ul>
+      </div></div>
+      <div class="room"><div class="body">
+        <h3>Day Trips</h3>
+        <ul>
+          <li>Lake George — <span class="fill">[FILL IN: drive time]</span></li>
+          <li>Saratoga Springs — <span class="fill">[FILL IN]</span></li>
+          <li>Rutland / Killington, VT — <span class="fill">[FILL IN]</span></li>
+          <li><span class="fill">[FILL IN: hiking, skiing, foliage routes]</span></li>
+        </ul>
+      </div></div>
+      <div class="room"><div class="body">
+        <h3>Getting Here</h3>
+        <ul>
+          <li><span class="fill">[FILL IN: nearest highways / exits]</span></li>
+          <li><span class="fill">[FILL IN: nearest Amtrak station]</span></li>
+          <li><span class="fill">[FILL IN: nearest airport — Albany (ALB)?]</span></li>
+        </ul>
+      </div></div>
+    </div>
+  </section>
+
+  <section id="rates">
+    <h2>Rates &amp; Policies</h2>
+    <p class="sub">Straightforward pricing, breakfast always included.</p>
+    <table class="rates">
+      <tr><th>Room</th><th>Weeknight</th><th>Weekend</th><th>Weekly</th></tr>
+      <tr><td><span class="fill">[FILL IN: Room 1]</span></td><td>$<span class="fill">[FILL IN]</span></td><td>$<span class="fill">[FILL IN]</span></td><td>$<span class="fill">[FILL IN]</span></td></tr>
+      <tr><td><span class="fill">[FILL IN: Room 2]</span></td><td>$<span class="fill">[FILL IN]</span></td><td>$<span class="fill">[FILL IN]</span></td><td>$<span class="fill">[FILL IN]</span></td></tr>
+      <tr><td><span class="fill">[FILL IN: Room 3 / Whole House]</span></td><td>$<span class="fill">[FILL IN]</span></td><td>$<span class="fill">[FILL IN]</span></td><td>$<span class="fill">[FILL IN]</span></td></tr>
+    </table>
+    <div class="policies" style="margin-top:28px">
+      <div><h3>Check-in / Check-out</h3><p>Check-in from <span class="fill">[FILL IN]</span>, check-out by <span class="fill">[FILL IN]</span>.</p></div>
+      <div><h3>Cancellation</h3><p><span class="fill">[FILL IN: e.g. full refund up to 7 days before arrival]</span>.</p></div>
+      <div><h3>Minimum Stay</h3><p><span class="fill">[FILL IN: e.g. 2 nights on weekends, none midweek]</span>.</p></div>
+      <div><h3>Payment</h3><p><span class="fill">[FILL IN: card / Venmo / cash; deposit policy]</span>.</p></div>
+    </div>
+  </section>
+
+  <section id="book">
+    <div class="booking">
+      <h2>Book a Stay</h2>
+      <p class="sub">Send an inquiry and Rick will reply personally to confirm availability — usually within a day. No payment due until your stay is confirmed.</p>
+      <!--
+        BOOKING FORM SETUP:
+        Option A (zero setup): the form opens the guest's email app addressed to
+        stay@15greenfield.com with details pre-filled. Works today.
+        Option B (recommended): create a free form at formspree.io, then replace
+        the form action below with your Formspree endpoint and remove the
+        onsubmit handler. Inquiries then arrive by email directly.
+      -->
+      <form class="book" id="bookForm">
+        <div>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" required placeholder="Jane Guest">
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="jane@example.com">
+        </div>
+        <div>
+          <label for="checkin">Check-in</label>
+          <input id="checkin" name="checkin" type="date" required>
+        </div>
+        <div>
+          <label for="checkout">Check-out</label>
+          <input id="checkout" name="checkout" type="date" required>
+        </div>
+        <div>
+          <label for="room">Room</label>
+          <select id="room" name="room">
+            <option>No preference</option>
+            <option>[FILL IN: Room 1]</option>
+            <option>[FILL IN: Room 2]</option>
+            <option>[FILL IN: Room 3 / Whole House]</option>
+          </select>
+        </div>
+        <div>
+          <label for="guests">Guests</label>
+          <select id="guests" name="guests">
+            <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option>
+          </select>
+        </div>
+        <div class="full">
+          <label for="notes">Anything we should know?</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Arrival time, dietary needs, occasion, questions…"></textarea>
+        </div>
+        <button type="submit">Send Booking Inquiry</button>
+      </form>
+      <p class="note">Prefer email or phone? Write to <strong>stay@15greenfield.com</strong> <span class="fill">[FILL IN: set up forwarding]</span> or call <span class="fill">[FILL IN: phone]</span>.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big">15 Greenfield</div>
+    <p>15 Greenfield <span class="fill">[FILL IN: road name]</span>, Hampton, NY <span class="fill">[FILL IN: ZIP]</span><br>
+    stay@15greenfield.com · <span class="fill">[FILL IN: phone]</span><br>
+    © 2026 15 Greenfield · Hosted by Rick Hyland</p>
+  </div>
+</footer>
+
+<script>
+  // Booking inquiry -> pre-filled email (Option A). See form comment above
+  // for switching to Formspree so inquiries send without a mail app.
+  document.getElementById('bookForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var f = e.target;
+    var subject = 'Booking inquiry: ' + f.checkin.value + ' to ' + f.checkout.value;
+    var body = [
+      'Name: ' + f.name.value,
+      'Email: ' + f.email.value,
+      'Check-in: ' + f.checkin.value,
+      'Check-out: ' + f.checkout.value,
+      'Room: ' + f.room.value,
+      'Guests: ' + f.guests.value,
+      '',
+      f.notes.value
+    ].join('\n');
+    window.location.href = 'mailto:stay@15greenfield.com'
+      + '?subject=' + encodeURIComponent(subject)
+      + '&body=' + encodeURIComponent(body);
+  });
+  // Keep check-out after check-in
+  var ci = document.getElementById('checkin'), co = document.getElementById('checkout');
+  ci.addEventListener('change', function(){ co.min = ci.value; if(co.value && co.value <= ci.value) co.value = ''; });
+</script>
+
+</body>
+</html>
