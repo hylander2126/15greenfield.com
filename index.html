@@ -23,7 +23,7 @@
   h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:400}
   a{color:var(--moss)}
   .wrap{max-width:1020px;margin:0 auto;padding:0 24px}
-  .fill{background:#fdf0d5;border:1px dashed var(--clay);color:#7a421f;border-radius:4px;padding:0 6px;font-size:.92em;white-space:nowrap}
+  .fill{background:#fdf0d5;border:1px dashed var(--clay);color:#7a421f;border-radius:4px;padding:0 6px;font-size:.92em}
 
   header{position:sticky;top:0;background:rgba(247,242,231,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
   nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
@@ -76,8 +76,10 @@
   .amen h3{font-size:1.1rem;margin-bottom:6px}
   .amen p{color:var(--muted);font-size:.95rem}
 
-  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
   .gallery .ph{min-height:180px}
+  .gallery img.real{height:auto;aspect-ratio:3/2}
+  .hero-img img.real{height:auto;aspect-ratio:16/9}
 
   table.rates{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
   table.rates th,table.rates td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line)}
@@ -131,8 +133,7 @@
     <a class="btn btn-primary" href="#book">Check Availability</a>
     <a class="btn btn-ghost" href="#rooms">See the Rooms</a>
     <div class="hero-img">
-      <!-- REPLACE with: <img class="real" src="images/house-front.jpg" alt="15 Greenfield, front of house"> -->
-      <div class="ph tall"><span>[ Photo: front of house / grounds ]</span></div>
+      <img class="real" src="images/meadow-sunset.jpg" alt="Sunset over the meadow and woods, seen from the deck">
     </div>
   </div>
 
@@ -145,8 +146,7 @@
         <p>Guests have the run of <span class="fill">[FILL IN: common spaces — porch, sitting room, garden, acreage]</span>, and breakfast is <span class="fill">[FILL IN: what's served, when, where — e.g. "served 7:30–9:30 in the dining room: eggs from down the road, homemade bread, strong coffee"]</span>.</p>
         <p><span class="fill">[FILL IN: who it's perfect for — leaf-peepers, skiers, wedding guests, writers, people passing through to Vermont]</span></p>
       </div>
-      <!-- REPLACE with: <img class="real" src="images/porch.jpg" alt="The porch at 15 Greenfield"> -->
-      <div class="ph tall"><span>[ Photo: porch / interior / garden ]</span></div>
+      <img class="real" src="images/deck-view.jpg" alt="The new wooden deck, looking out over the meadow" loading="lazy">
     </div>
   </section>
 
@@ -216,14 +216,12 @@
 
   <section id="gallery">
     <h2>Gallery</h2>
-    <p class="sub">A look around. <span class="fill">[FILL IN: 6–9 photos — rooms, breakfast, grounds, seasons]</span></p>
+    <p class="sub">A look around, from summer to fall.</p>
     <div class="gallery">
-      <div class="ph"><span>[ Photo ]</span></div>
-      <div class="ph"><span>[ Photo ]</span></div>
-      <div class="ph"><span>[ Photo ]</span></div>
-      <div class="ph"><span>[ Photo ]</span></div>
-      <div class="ph"><span>[ Photo ]</span></div>
-      <div class="ph"><span>[ Photo ]</span></div>
+      <img class="real" src="images/creek.jpg" alt="A shallow, tree-lined creek on a sunny summer day" loading="lazy">
+      <img class="real" src="images/autumn-view.jpg" alt="Two people at the deck rail looking over the meadow in autumn" loading="lazy">
+      <img class="real" src="images/working-outside.jpg" alt="Laptops on an outdoor table overlooking the meadow" loading="lazy">
+      <img class="real" src="images/evening-sky.jpg" alt="Rippled clouds over the treeline at night" loading="lazy">
     </div>
   </section>
 
